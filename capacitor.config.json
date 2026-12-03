@@ -1,0 +1,6 @@
+{
+  "appId": "com.jeanboucher.fingerpicker",
+  "appName": "Finger Picker Jean",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

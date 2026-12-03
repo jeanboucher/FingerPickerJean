@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Choisissez au hasard le premier joueur.">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/style.css">
+  <title>Finger Picker Jean</title>
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="eyebrow">JEU DE SOCIÉTÉ</div>
+      <h1>FINGER <span>PICKER</span></h1>
+      <p class="subtitle">Qui commence la partie ?</p>
+    </header>
+    <section class="stage" id="stage" aria-label="Zone où les joueurs déposent leurs doigts">
+      <div class="stage-halo"></div>
+      <div class="prompt" id="prompt">
+        <div class="finger-icon">☝</div>
+        <strong>Posez vos doigts</strong>
+        <span>Un doigt par joueur, n'importe où dans la zone</span>
+      </div>
+      <div id="fingers" class="fingers"></div>
+      <div class="countdown" id="countdown" aria-live="polite"></div>
+      <div class="winner" id="winner" aria-live="polite"></div>
+    </section>
+    <footer>
+      <div class="status" id="status">En attente des joueurs</div>
+      <div class="hint">Le compte à rebours démarre automatiquement après le dernier doigt.</div>
+      <button id="soundToggle" class="sound" type="button" aria-label="Activer ou désactiver le son">🔊 Son activé</button>
+    </footer>
+  </main>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>

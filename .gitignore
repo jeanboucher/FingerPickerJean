@@ -1,0 +1,23 @@
+node_modules/
+dist/
+www/
+
+# Android Studio and Gradle output
+.idea/
+android/.gradle/
+android/local.properties
+android/**/build/
+android/captures/
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+
+# Signing credentials and local environment
+*.jks
+*.keystore
+key.properties
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
